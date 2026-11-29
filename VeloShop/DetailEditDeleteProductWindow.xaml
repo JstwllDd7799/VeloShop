@@ -1,0 +1,40 @@
+﻿<Window x:Class="VeloShop.DetailEditDeleteProductWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:VeloShop"
+        mc:Ignorable="d"
+        Title="Просмотр и редактирование товара" MinHeight="650" MinWidth="500" MaxHeight="700" MaxWidth="550" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel Margin="15">
+
+            <Image Source="/Images/picture.png"/>
+            <TextBlock Text="Название: "/>
+            <TextBox x:Name="txtname"/>
+
+            <TextBlock Text="Описание: "/>
+            <TextBox x:Name="txtdescr"/>
+
+            <TextBlock Text="Производитель: "/>
+            <ComboBox x:Name="cbcomp"/>
+            <TextBlock Text="категория: "/>
+            <ComboBox x:Name="cbcat"/>
+            <TextBlock Text="Поставщик: "/>
+            <ComboBox x:Name="cbsup"/>
+            <TextBlock Text="Кол-во на складе: "/>
+            <TextBox x:Name="txtcount"/>
+
+            <TextBlock Text="Цена: "/>
+            <TextBox x:Name="txtprice"/>
+            <TextBlock Text="Скидка: "/>
+            <TextBox x:Name="txtsale"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnedit" Content="Редактировать"  Click="btnedit_Click"/>
+                <Button x:Name="btndelete" Content="Удалить"  Click="btndelete_Click"/>
+                <Button x:Name="btncancel" Content="Отмена" Click="btncancel_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

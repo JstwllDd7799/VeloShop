@@ -1,0 +1,34 @@
+﻿<Window x:Class="VeloShop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:VeloShop"
+        mc:Ignorable="d"
+        Title="каталог" MinHeight="600" MinWidth="1000" MaxHeight="800" MaxWidth="1200">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0">
+            <Image Source="/Images/icon.jpg" DockPanel.Dock="Left"/>
+            <StackPanel DockPanel.Dock="Right">
+                <Button x:Name="btnExit" Content="Выход" Click="btnExit_Click"/>
+                <TextBlock x:Name="txtrole"/>
+            </StackPanel>
+            <TextBlock Text="Каталог товаров" Style="{StaticResource Header}"/>
+        </DockPanel>
+
+        <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto" Margin="8">
+            <StackPanel x:Name="ProductPanel" Margin="12"/>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" HorizontalAlignment="Right" Orientation="Horizontal">
+            <Button x:Name="btnOrders" Content="Заказы" Click="btnOrders_Click"/>
+            <Button Content="Добавить товар" x:Name="addproduct" Click="addproduct_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

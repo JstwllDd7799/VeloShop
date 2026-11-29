@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1fcf10f06c5e421cb9f7793f534384e4" Name="Diagram1">
+        <EntityTypeShape EntityType="VeloShopModel.Category" Width="1.5" PointX="0.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.Company" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.DeliveryPoint" Width="1.5" PointX="0.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.OrderProduct" Width="1.5" PointX="5.25" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.Orders" Width="1.5" PointX="3" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.Product" Width="1.5" PointX="3" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.Role" Width="1.5" PointX="3" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.Supplier" Width="1.5" PointX="5.25" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="VeloShopModel.Users" Width="1.5" PointX="5.25" PointY="9.5" IsExpanded="true" />
+        <AssociationConnector Association="VeloShopModel.FK_OrderProduct_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.FK_OrderProduct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.OrderPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.OrderUser" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.ProductCategory" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.ProductCompany" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.ProductSupplier" ManuallyRouted="false" />
+        <AssociationConnector Association="VeloShopModel.UserRole" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
